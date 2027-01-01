@@ -1,0 +1,85 @@
+.week {
+  margin: 72px 4px 0;
+  color: var(--muted);
+}
+
+.week h2 { color: #141414; }
+.week > p { margin-top: 8px; font-size: 16px; }
+
+.summary {
+  display: grid;
+  grid-template-columns: 450fr 572fr;
+  gap: 30px;
+  margin-top: 32px;
+}
+
+.running, .metrics div {
+  background: white;
+  border-radius: 10px;
+}
+
+.running {
+  padding: 24px 38px 32px;
+  box-shadow: var(--shadow);
+}
+
+.running h3 {
+  color: var(--blue);
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.running h3 span, .metrics dd span {
+  font-size: 16px;
+  font-weight: 500;
+  color: #6a78db;
+}
+
+.running p { margin-top: 8px; }
+
+.donut {
+  width: 170px;
+  margin: 56px auto 0;
+  position: relative;
+}
+
+.donut > span {
+  position: absolute;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.donut > span:first-of-type { right: 88%; bottom: 8%; }
+.donut > span:last-of-type { left: 88%; top: 6%; }
+
+.donut > span::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  display: inline-block;
+  margin-right: 4px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+.donut > span:last-of-type::before { background: var(--light-blue); }
+
+.metrics div { padding: 20px 30px; }
+.metrics div + div { margin-top: 16px; }
+
+.metrics dd {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--blue);
+}
+
+.metrics div:last-child dd { color: var(--red); }
+.metrics div:last-child dd span { color: #cc583f; }
+
+@media (max-width: 920px) {
+  .summary { grid-template-columns: 1fr; gap: 16px; }
+  .running { padding: 24px; }
+  .week { margin-top: 40px; }
+  .donut { margin-top: 28px; }
+}

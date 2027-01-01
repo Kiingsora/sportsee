@@ -1,0 +1,36 @@
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 52px;
+  background: white;
+  border-radius: 10px;
+  color: var(--blue);
+  font-size: 16px;
+}
+
+.banner p {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  line-height: 1.5;
+}
+
+.banner p::before {
+  content: "✦";
+  font-size: 18px;
+  text-shadow: 8px -6px 0 var(--blue), 10px 6px 0 var(--blue);
+  transform: scale(0.7);
+}
+
+.banner a { flex-shrink: 0; }
+
+@media (max-width: 1060px) {
+  .banner { padding-inline: 24px; }
+}
+
+@media (max-width: 720px) {
+  .banner { flex-direction: column; }
+  .banner a { width: 100%; padding-inline: 16px; }
+}
