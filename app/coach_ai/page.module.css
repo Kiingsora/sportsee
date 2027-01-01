@@ -1,0 +1,16 @@
+.coach {
+  background: white;
+  padding: 48px 24px;
+  border-radius: 20px;
+  width: min(100%, 620px);
+  margin: auto;
+  text-align: center;
+}
+
+.coach h1 { color: var(--blue); }
+
+.coach p {
+  margin: 16px 0 32px;
+  color: var(--muted);
+  line-height: 1.5;
+}
