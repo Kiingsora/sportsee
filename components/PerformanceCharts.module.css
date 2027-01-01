@@ -1,0 +1,102 @@
+.performance {
+  margin: 0 4px;
+}
+
+.charts {
+  display: grid;
+  grid-template-columns: 445fr 583fr;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.card {
+  min-width: 0;
+  padding: 28px clamp(22px, 2.75vw, 40px) 25px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+.card header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--blue);
+}
+
+.card + .card header { color: var(--red); }
+
+.card > p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.period {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #141414;
+  font-size: 12px;
+}
+
+.period button {
+  width: 24px;
+  height: 24px;
+  border-radius: 10px;
+  border: 1px solid var(--muted);
+  font: 18px/1 Arial, sans-serif;
+}
+
+.period button:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+  background: var(--background);
+}
+
+.plot {
+  height: 310px;
+  margin: 35px 0 12px -8px;
+  text-transform: capitalize;
+}
+
+.plot > p {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  color: var(--muted);
+  text-transform: none;
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.legend span::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 4px;
+  background: #858fff;
+}
+
+.card + .card .legend span:first-child::before { background: var(--light-red); }
+.legend span:nth-child(2)::before { background: var(--red); }
+.legend span:nth-child(3)::before { background: var(--blue); }
+
+@media (min-width: 921px) and (max-width: 1070px) {
+  .card { padding-inline: 18px; }
+  .card h3 { font-size: 18px; }
+}
+
+@media (max-width: 920px) {
+  .charts { grid-template-columns: 1fr; }
+  .plot { height: 250px; margin-top: 24px; }
+}
