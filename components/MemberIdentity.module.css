@@ -1,0 +1,27 @@
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.identity img {
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 180ms ease;
+}
+
+.identity img:hover {
+  transform: scale(1.05);
+}
+
+.identity p {
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+  .identity { gap: 14px; }
+  .identity img { width: 76px; height: 86px; }
+  .identity h1 { font-size: 20px; }
+  .identity p { font-size: 13px; }
+}
